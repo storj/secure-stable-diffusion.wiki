@@ -36,7 +36,7 @@ Review the price on the confirmation dialog and click the Launch Virtual Machine
 
 ![image](https://github.com/storj/secure-stable-diffusion-runpod/assets/468091/3bbfcafc-c274-4b55-bbcf-9a379c4203df)
 
-Copy the connect info for the VM. The first line is the SSH command to execute in the Terminal. The second line is the password to authenticate with.
+Copy the connect info for the VM to a safe place. You will need this info to connect to the VM in the next step. The first line is the SSH command to execute in the Terminal. The second line is the password to authenticate with.
 
 ![image](https://github.com/storj/secure-stable-diffusion-runpod/assets/468091/2aa8297a-175b-4fa6-b718-cacc31548c80)
 
@@ -47,3 +47,13 @@ Wait until the VM status turns to Running.
 ![image](https://github.com/storj/secure-stable-diffusion-runpod/assets/468091/7462c203-5fb5-4c25-ac4c-94a2e404d5d1)
 
 ## Connect to the VM
+
+Open the command terminal of your operating system and execute the command from the previous step to connect to the VM via SSH.
+
+When prompted, enter the password (again, you should have it from the previous step).
+
+TODO
+
+## Next step
+
+Launch the Docker container in inference mode.
