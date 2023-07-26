@@ -4,7 +4,7 @@
 
 ## Find the external port number of Stable Studio
 
-The Stable Diffusion Web UI runs on port 3000. This is the port number inside the Docker container, and it is not directly accessible. In the [[Launch the Docker container in inference mode|VALDI: Launch the Docker container in inference mode]] step, this port was mapped to the host's HTTP port 80. This port is not directly accessible too. The VM forwards it to an external port through the firewall. You can connect to this external port number.
+The Stable Studio runs on port 3000. This is the port number inside the Docker container, and it is not directly accessible. In the [[Launch the Docker container in inference mode|VALDI: Launch the Docker container in inference mode]] step, this port was mapped to the host's HTTP port 80. This port is not directly accessible too. The VM forwards it to an external port through the firewall. You can connect to this external port number.
 
 You can find the external port number on the VM info page.
 
