@@ -35,7 +35,7 @@ As this RunPod template is focused on security, we recommend turning the Encrypt
 
 You can choose between On Demand (Non-Interruptible) and Spot (Interruptible) deployment. The Spot option is a good way to save money if you don't mind your VM being accidentally stopped. It would be easy to start it up again. All data will be preserved on the Volume Disk.
 
-Optionally, [configure the pod to download your AI models from Storj automatically](https://github.com/storj/secure-stable-diffusion-runpod/wiki/Configure-the-pod-to-download-your-AI-models-from-Storj-automatically).
+Optionally, [[configure the pod to download your AI models from Storj automatically|RunPod: Configure the pod to download your AI models from Storj automatically]].
 
 ![image](https://github.com/storj/secure-stable-diffusion-runpod/assets/468091/5b5cd8a2-c886-4bd6-a836-69cd0eac619f)
 
@@ -53,4 +53,4 @@ The pod is now starting. You can observe the logs using the Logs button.
 
 ## Next step
 
-[[Launch the Stable Diffusion Web UI|RunPod:Launch the Stable Diffusion Web UI]].
+[[Launch the Stable Diffusion Web UI|RunPod: Launch the Stable Diffusion Web UI]].
