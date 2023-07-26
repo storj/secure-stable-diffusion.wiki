@@ -64,3 +64,19 @@ http://<ip-address>:<external-port-number>
 ```
 
 Replace `<ip-address>` with the actual IP address of your VM and `<external-port-number>` with the port number identified in the previous step.
+
+Paste the password from the clipboard in the "Password or token" field and click the "Log in" button.
+
+![image](https://github.com/storj/secure-stable-diffusion-runpod/assets/468091/910bbc25-259f-49e6-b7f0-221b50fc1dc1)
+
+## Train your model
+
+You are now in the JupyterLab interface. Look at the file browser sidebar on the left. Find the `DreamBooth_Stable_Diffusion.ipynb` file and double-click it. 
+
+![image](https://github.com/storj/secure-stable-diffusion-runpod/assets/468091/59588826-7077-4915-bedf-90ce4d60e374)
+
+The notebook will open. Follow the instructions inside the notebook on how to train your model with DreamBooth.
+
+To execute a step from the notebook, click on the Play button or use the `Ctrl+Enter` keyboard shortcut.
+
+![image](https://github.com/storj/secure-stable-diffusion-runpod/assets/468091/d73d62b0-320d-4a83-8851-ab7b29f1f32e)
