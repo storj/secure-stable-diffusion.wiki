@@ -1,0 +1,49 @@
+## Prerequisites
+
+* [[Start and connect to a Direct VM|VALDI: Start and connect to a Direct VM]]
+
+## Create the local workspace directory
+
+If you haven't done it yet, execute the following command in the connected SSH terminal:
+
+```
+mkdir /home/user/workspace
+```
+
+This is where the `/workspace` directory of the Docker container will be mounted to the local file system.
+
+## Run the Docker container
+
+Execute the following command in the SSH terminal:
+
+```
+docker run \
+    --rm \
+    --runtime=nvidia \
+    --gpus all \
+    -p 80:8888 \
+    -p 443:7860 \
+    --mount type=bind,source=/home/user/workspace,destination=/workspace \
+    -e JUPYTER_PASSWORD=<password> \
+    storjlabs/secure-stable-diffusion
+```
+
+Flags:
+* `--rm` automatically deletes the container after it stops. It is recommended to have to keep the system clean.
+* `--runtime=nvidia` is required to load the [NVIDIA Container Runtime](https://developer.nvidia.com/nvidia-container-runtime).
+* `--gpus all` is required to access the GPU.
+* `-p 80:8888` exposes the JupyterLab's HTTP port to the host system's HTTP port.
+* `-p 443:7860` exposes the Stable DiffusionStability Studio Web UI's HTTP port to the host system's HTTPS port.
+* `--mount type=bind,source=/home/user/workspace,destination=/workspace` mounts the Docker container's workspace directory to the host file system.
+* `-e JUPYTER_PASSWORD=<password>` configures a password to connect to JupyterLab. Replace `<password>` with a password of your choice.
+
+The above `docker run` command will pull the Docker image and start the container.
+
+## Watch the execution logs
+
+The container is started once logs like these are printed:
+```
+[I 2023-07-26 21:11:03.793 ServerApp] Jupyter Server 2.6.0 is running at:
+[I 2023-07-26 21:11:03.793 ServerApp] http://localhost:8888/lab?token=...
+[I 2023-07-26 21:11:03.793 ServerApp]     http://127.0.0.1:8888/lab?token=...
+```
