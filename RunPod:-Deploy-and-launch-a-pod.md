@@ -53,4 +53,4 @@ The pod is now starting. You can observe the logs using the Logs button.
 
 ## Next step
 
-[Launch the Stable Diffusion Web UI](https://github.com/storj/secure-stable-diffusion-runpod/wiki/Launch-the-Stable-Diffusion-Web-UI).
+[[Launch the Stable Diffusion Web UI|RunPod:Launch the Stable Diffusion Web UI]].
