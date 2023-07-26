@@ -18,7 +18,7 @@ Click on the "Connect to HTTP Service [Port 7860]" button, and it will open in a
 
 ## Unleash your creativity
 
-If you [[configured the pod to download your AI models from Storj automatically|RunPod: Configured the pod to download your AI models from Storj automatically]], the Stable Diffusion Web UI will load them. Otherwise, it will load the default Stable Diffusion v1.5 model.
+If you [[configured the pod to download your AI models from Storj automatically|RunPod: Configure the pod to download your AI models from Storj automatically]], the Stable Diffusion Web UI will load them. Otherwise, it will load the default Stable Diffusion v1.5 model.
 
 Follow the [Stable Diffusion Web UI documentation](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki) to create fantastic images.
 
