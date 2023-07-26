@@ -1,6 +1,6 @@
 The template will download the [Stable Diffusion v1.5](https://huggingface.co/runwayml/stable-diffusion-v1-5) AI model by default. You can customize your pod deployment if you want to use a different model from your Storj bucket.
 
-Follow the instructions to [deploy and launch a pod](https://github.com/storj/secure-stable-diffusion-runpod/wiki/Deploy-and-launch-a-pod) until you reach the screen to customize the deployment.
+Follow the instructions to [[deploy and launch a pod|RunPod: deploy and launch a pod]] until you reach the screen to customize the deployment.
 
 ## Customize the deployment
 
@@ -26,4 +26,4 @@ Confirm your changes using the Set Overrides button.
 
 ## Next step
 
-Continue following the instructions to [deploy and launch a pod](https://github.com/storj/secure-stable-diffusion-runpod/wiki/Deploy-and-launch-a-pod).
+Continue following the instructions to [[deploy and launch a pod|RunPod: deploy and launch a pod]].
