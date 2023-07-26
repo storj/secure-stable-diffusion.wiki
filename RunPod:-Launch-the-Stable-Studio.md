@@ -1,3 +1,7 @@
+## Prerequisites
+
+* [[Deploy and launch a pod|RunPod: Deploy and launch a pod]]
+
 ## Open the Connect screen
 
 When your Docker container starts, you can connect to the provided services using the Connect button.
@@ -22,7 +26,7 @@ Stable Studio requires a little configuration. Go ahead and click on the cogs bu
 
 ## Configure the Stable Diffusion Web UI address
 
-The Stable Studio is launched with the Stable Diffusion Web UI plugin. Enter the address of the Stable Diffusion Web UI backend in the Host URL. You can take the address from the web browser's address bar when you [launch the Stable Diffusion Web UI](https://github.com/storj/secure-stable-diffusion-runpod/wiki/Launch-the-Stable-Diffusion-Web-UI).
+The Stable Studio is launched with the Stable Diffusion Web UI plugin. Enter the address of the Stable Diffusion Web UI backend in the Host URL. You can take the address from the web browser's address bar when you [[launch the Stable Diffusion Web UI|RunPod: Launch the Stable Diffusion Web UI]].
 
 _Note: Remove any trailing slash `/` from the address as Stable Studio if there is one._
 
@@ -50,4 +54,4 @@ You are now set to start dreaming in Stable Studio.
 
 ## Next step
 
-[Train your model and upload it to Storj](https://github.com/storj/secure-stable-diffusion-runpod/wiki/Train-your-model-and-upload-it-to-Storj).
+[[Train your model and upload it to Storj|RunPod: Train your model and upload it to Storj]].
