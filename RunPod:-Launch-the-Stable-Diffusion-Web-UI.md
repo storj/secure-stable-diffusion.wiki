@@ -1,3 +1,7 @@
+## Prerequisites
+
+* [[Deploy and launch a pod|RunPod: Deploy and launch a pod]]
+
 ## Open the Connect screen
 
 When your Docker container starts, you can connect to the provided services using the Connect button.
@@ -14,7 +18,7 @@ Click on the "Connect to HTTP Service [Port 7860]" button, and it will open in a
 
 ## Unleash your creativity
 
-If you [configured the pod to download your AI models from Storj automatically](https://github.com/storj/secure-stable-diffusion-runpod/wiki/Configure-the-pod-to-download-your-AI-models-from-Storj-automatically), the Stable Diffusion Web UI will load them. Otherwise, it will load the default Stable Diffusion v1.5 model.
+If you [[configured the pod to download your AI models from Storj automatically|RunPod: Configured the pod to download your AI models from Storj automatically]], the Stable Diffusion Web UI will load them. Otherwise, it will load the default Stable Diffusion v1.5 model.
 
 Follow the [Stable Diffusion Web UI documentation](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki) to create fantastic images.
 
@@ -22,4 +26,4 @@ Follow the [Stable Diffusion Web UI documentation](https://github.com/AUTOMATIC1
 
 ## Next step
 
-[Launch the Stable Studio](https://github.com/storj/secure-stable-diffusion-runpod/wiki/Launch-the-Stable-Studio).
+[[Launch the Stable Studio|RunPod: Launch the Stable Studio]].
