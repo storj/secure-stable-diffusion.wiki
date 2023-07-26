@@ -42,3 +42,5 @@ Explanation of the flags:
 * `-e STORJ_ACCESS=<access-grant>` configures a Storj [access grant](https://docs.storj.io/dcs/concepts/access/access-grants) for automatically downloading AI models from a Storj bucket to the Docker container. Replace `<access-grant>` with the actual access grant.
 * `-e STORJ_BUCKET=<bucket-name>` configures the Storj bucket to download the AI models. Replace `<bucket-name>` with the actual bucket name.
 * `-e STORJ_MODEL_PATH=<object-key-or-prefix>` configure the object key or the object prefix with the location of the AI models in the Storj bucket. Replace `<object-key-or-prefix>` with the actual object key or prefix. If it is an object key, this object will be downloaded. If it is an object prefix (it must end with a trailing slash), all object starting with this prefix will be recursively downloaded.
+
+Setting the `STORJ_ACCESS`, `STORJ_BUCKET`, and `STORJ_MODEL_PATH` environment variables is optional. If one is missing, no AI model will be downloaded from Storj. Instead, the default [Stable Diffusion v1.5](https://huggingface.co/runwayml/stable-diffusion-v1-5) will be downloaded.
