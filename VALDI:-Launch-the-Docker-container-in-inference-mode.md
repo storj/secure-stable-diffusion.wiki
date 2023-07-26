@@ -32,8 +32,10 @@ docker run \
 ```
 
 Explanation of the flags:
-* `-d` will start the container in daemon mode. Use it if you want the container to run after disconnecting from the SSH session.
-* `--rm` will automatically delete the container after it stops. It is recommended to have to keep the system clean.
+* `-d` starts the container in daemon mode. Use it if you want the container to run after disconnecting from the SSH session.
+* `--rm` automatically deletes the container after it stops. It is recommended to have to keep the system clean.
 * `--runtime=nvidia` is required to load the [NVIDIA Container Runtime](https://developer.nvidia.com/nvidia-container-runtime).
 * `--gpus all` is required to access the GPU.
-* 
+* `-p 80:3000` exposes the Stability Studio's HTTP port to the host system's HTTP port.
+* `-p 443:7860` exposes the Stable Diffusion Web UI's HTTP port to the host system's HTTPS port.
+* `--mount type=bind,source=/home/user/workspace,destination=/workspace` mounts the Docker container's workspace folder to the host file system.
