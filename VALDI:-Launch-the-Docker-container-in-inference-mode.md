@@ -31,7 +31,7 @@ docker run \
     storjlabs/secure-stable-diffusion
 ```
 
-Explanation of the flags:
+Flags:
 * `-d` starts the container in daemon mode. Use it if you want the container to run after disconnecting from the SSH session.
 * `--rm` automatically deletes the container after it stops. It is recommended to have to keep the system clean.
 * `--runtime=nvidia` is required to load the [NVIDIA Container Runtime](https://developer.nvidia.com/nvidia-container-runtime).
@@ -44,3 +44,21 @@ Explanation of the flags:
 * `-e STORJ_MODEL_PATH=<object-key-or-prefix>` configure the object key or the object prefix with the location of the AI models in the Storj bucket. Replace `<object-key-or-prefix>` with the actual object key or prefix. If it is an object key, this object will be downloaded. If it is an object prefix (it must end with a trailing slash), all object starting with this prefix will be recursively downloaded.
 
 Setting the `STORJ_ACCESS`, `STORJ_BUCKET`, and `STORJ_MODEL_PATH` environment variables is optional. If one is missing, no AI model will be downloaded from Storj. Instead, the default [Stable Diffusion v1.5](https://huggingface.co/runwayml/stable-diffusion-v1-5) will be downloaded.
+
+The above `docker run` command will pull the Docker image and start the container.
+
+## Watch the execution logs
+
+If you used the `-d` flag, you must execute the `docker logs -f <container-name>` command to watch the execution logs. You can find the container name using the `docker ps` command.
+
+If you did not use the `-d` flag, the logs will be printed directly in the SSH terminal.
+
+The container is started once logs like these are printed:
+```
+➤ YN0000: [@stability/stablestudio-ui]:   ➜  Local:   http://localhost:3000/
+➤ YN0000: [@stability/stablestudio-ui]:   ➜  Network: http://172.17.0.2:3000/
+```
+
+## Next step
+
+[[Launch the Stable Diffusion Web UI|VALDI: Launch the Stable Diffusion Web UI]].
