@@ -74,4 +74,4 @@ You are now connected to the VM.
 
 ## Next step
 
-Launch the Docker container in inference mode.
+[[Launch the Docker container in inference mode|VALDI: Launch the Docker container in inference mode]].
