@@ -42,17 +42,35 @@ Copy the connect info for the VM to a safe place. You will need this info to con
 
 Click the Okay button. You will be redirected to the Your Session section.
 
-Wait until the VM status turns to Running.
+## Connect to the VM
+
+The Your Session section should show the VM status as Running. Click it.
 
 ![image](https://github.com/storj/secure-stable-diffusion-runpod/assets/468091/7462c203-5fb5-4c25-ac4c-94a2e404d5d1)
 
-## Connect to the VM
+This opens the VM info. Look at the SSH Port field. If it displays the SSH port number (e.g. 10001), you can continue with the next step and connect to the VM.
+
+If the SSH port number is not displayed yet, the SSH agent is still starting. Wait a little bit and refresh the page until the SSH port number is displayed.
+
+![image](https://github.com/storj/secure-stable-diffusion/assets/468091/0f978c5f-e493-4916-a68f-a56744492217)
 
 Open the command terminal of your operating system and execute the command from the previous step to connect to the VM via SSH.
 
+```
+ssh -p <ssh-port> user@<ip-address>
+```
+
+Replace `<ssh-port>` and `<ip-address>` with the actual SSH port and IP address of your VM.
+
+Respond with `yes` if prompted to accept a key fingerprint.
+
 When prompted, enter the password (again, you should have it from the previous step).
 
-TODO
+You should see a `Welcome to your VALDI Direct server.` message and system information.
+
+![image](https://github.com/storj/secure-stable-diffusion/assets/468091/904e37e5-7b2f-4f89-8112-9f719437bf41)
+
+You are now connected to the VM.
 
 ## Next step
 
