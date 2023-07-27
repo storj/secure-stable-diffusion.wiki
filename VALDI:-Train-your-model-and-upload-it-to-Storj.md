@@ -65,7 +65,7 @@ http://<ip-address>:<external-port-number>
 
 Replace `<ip-address>` with the actual IP address of your VM and `<external-port-number>` with the port number identified in the previous step.
 
-Paste the password from the clipboard in the "Password or token" field and click the "Log in" button.
+In the "Password or token" field, use the password you configured in the `JUPYTER_PASSWORD` environment variable. Then click the "Log in" button.
 
 ![image](https://github.com/storj/secure-stable-diffusion-runpod/assets/468091/910bbc25-259f-49e6-b7f0-221b50fc1dc1)
 
