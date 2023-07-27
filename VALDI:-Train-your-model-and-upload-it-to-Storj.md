@@ -33,7 +33,7 @@ Flags:
 * `--runtime=nvidia` is required to load the [NVIDIA Container Runtime](https://developer.nvidia.com/nvidia-container-runtime).
 * `--gpus all` is required to access the GPU.
 * `-p 80:8888` exposes the JupyterLab's HTTP port to the host system's HTTP port.
-* `-p 443:7860` exposes the Stable DiffusionStability Studio Web UI's HTTP port to the host system's HTTPS port.
+* `-p 443:7860` exposes the Stable Diffusion Web UI's HTTP port to the host system's HTTPS port.
 * `--mount type=bind,source=/home/user/workspace,destination=/workspace` mounts the Docker container's workspace directory to the host file system.
 * `-e JUPYTER_PASSWORD=<password>` configures a password to connect to JupyterLab. Replace `<password>` with a password of your choice.
 
